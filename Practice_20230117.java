@@ -1,0 +1,5 @@
+public class Practice_20230117 {
+        public static void main(String[] args) {
+            System.out.println("Practice for 2023-01-17");
+        }
+    }
